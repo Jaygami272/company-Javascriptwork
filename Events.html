@@ -1,0 +1,224 @@
+<html>
+    <body>
+        <script>
+             document.body.style.height = "100%";
+        document.body.style.display = "flex";
+        document.body.style.alignItems = "center";
+        document.body.style.justifyContent = "center";
+            const table = document.createElement("table");
+            table.border="1px solid black";
+            table.style.borderCollapse="collapse";
+            for(let i=0;i<4;i++){
+                let tr=document.createElement("tr");
+                for(let j=0;j<5;j++){
+                    let td=document.createElement("td");
+                    td.style.width="110px";
+                    td.style.textAlign="center";
+                    td.id="cell"+i+j;
+                    td.style.height="110px";
+                    tr.appendChild(td);
+                }
+                table.appendChild(tr);
+            }
+            document.body.appendChild(table);
+
+            //single click
+            let cell00=document.getElementById("cell00");
+             cell00.textContent="single click!";
+            cell00.addEventListener("click",function(){
+               
+                cell00.style.backgroundColor="pink";
+            });
+
+            //double click
+            let cell01=document.getElementById("cell01");
+             cell01.textContent="double click!"
+            cell01.addEventListener("dblclick",function(){
+               
+                cell01.style.backgroundColor="#e085c2";
+            });
+
+            //mousedown
+            let cell02=document.getElementById("cell02");
+             cell02.textContent="mousedown/up";
+            cell02.addEventListener("mousedown",function(){
+                 cell02.textContent="mouseup";
+                cell02.style.backgroundColor="#ff99ff";
+            });
+
+            //mouseup
+            cell02=document.getElementById("cell02");
+             
+            cell02.addEventListener("mouseup",function(){
+               cell02.textContent="mousedown";
+                cell02.style.backgroundColor="#9999ff";
+            });
+
+            cell03=document.getElementById("cell03");
+            let i=0;
+             cell03.textContent="mousemove "+i;
+            cell03.addEventListener("mousemove",function(){
+                cell03.textContent="mousemove "+i;
+                 cell03.style.backgroundColor="lightgray";
+                i++;
+            });
+
+            let perentdiv=document.createElement("div");
+            perentdiv.style.width="110px";
+            perentdiv.style.height="110px";
+            perentdiv.style.alignItems="center";
+            perentdiv.style.justifyContent="center";
+            perentdiv.style.display="flex";
+            let childdiv=document.createElement("div");
+            childdiv.style.width="50px";
+            childdiv.style.height="50px";
+            childdiv.textContent="";
+            childdiv.textAlign="center";
+           
+            childdiv.style.border="1px solid black";
+            childdiv.style.backgroundColor="white";
+
+            perentdiv.appendChild(childdiv);
+            cell04.appendChild(perentdiv);
+            perentdiv=document.getElementById("cell04");
+              //perentdiv.textContent="mouseover/mouseout";
+            perentdiv.addEventListener("mouseover",function(){
+                //perentdiv.textContent="mouseover";
+                perentdiv.style.backgroundColor="#ffb366";
+            });
+
+             perentdiv=document.getElementById("cell04");
+            perentdiv.addEventListener("mouseout",function(){
+                //perentdiv.textContent="mouseout";
+                perentdiv.style.backgroundColor="#dfbf9f";
+            });
+            
+            
+
+            cell10=document.getElementById("cell10");
+             cell10.textContent="mouseenter";
+            cell10.addEventListener("mouseenter",function(){
+                cell10.textContent="mouseenter";
+                cell10.style.backgroundColor="#b8b894";
+            });
+
+            cell10=document.getElementById("cell10");
+            cell10.addEventListener("mouseleave",function(){
+                cell10.textContent="mouseleave";
+                cell10.style.backgroundColor="#b3b300";
+            });
+
+            cell11=document.getElementById("cell11");
+            cell11.textContent="contextmenu";
+            cell11.addEventListener("contextmenu",function(){
+                    cell11.style.backgroundColor="#66cc00";
+            });
+
+            cell12=document.getElementById("cell12");
+            cell12.textContent="wheel";
+            let k=0;
+            cell12.addEventListener("wheel",function(){
+                cell12.textContent="wheel"+k;
+                cell12.style.backgroundColor="#e6e600"
+                k++;
+            });
+
+            cell13=document.getElementById("cell13");
+            cell13.textContent="drag";
+            window.addEventListener("dragstart",function(){
+                cell13.textContent="start drag";
+                cell13.style.backgroundColor="#ff8c66";
+            });
+
+            window.addEventListener("dragover",function(){
+                cell13.textContent="dragging";
+                cell13.style.backgroundColor="#ff8c66";
+            });
+
+            window.addEventListener("dragend",function(){
+                cell13.textContent="end drag";
+                cell13.style.backgroundColor="#ff8c66";
+            });
+
+            cell14=document.getElementById("cell14");
+            let inputfield=document.createElement("input");
+            inputfield.style.width="50px";
+            cell14.appendChild(inputfield);
+            inputfield.addEventListener("keydown",function(event){
+                cell14.style.backgroundColor="#5c85d6";
+                cell14.textContent="You press "+event.key;
+            });
+
+            cell20=document.getElementById("cell20");
+            let inputfield1=document.createElement("input");
+            inputfield1.style.width="50px";
+            cell20.appendChild(inputfield1);
+            inputfield1.addEventListener("keyup",function(event){
+                cell20.style.backgroundColor="#80bfff";
+                cell20.textContent="key up "+event.key;
+            });
+
+            cell21=document.getElementById("cell21");
+            window.addEventListener("load",function(){
+                cell21.textContent="page is loaded.."
+                cell21.style.backgroundColor="#ff99ff"
+            });
+
+            cell22=document.getElementById("cell22");
+             cell22.textContent="resize window"
+            window.addEventListener("resize",function(){
+                cell22.textContent="resize start"
+                cell22.style.backgroundColor="#ffe6cc"
+            });
+
+            cell23=document.getElementById("cell23");
+            let inputfield2=document.createElement("input");
+            inputfield2.style.width="50px";
+            cell23.appendChild(inputfield2);
+            inputfield2.addEventListener("focus",function(event){
+                cell23.style.backgroundColor="#80bfff";
+                //cell23.textContent="focus";
+            });
+
+            inputfield2.addEventListener("blur",function(event){
+                cell23.style.backgroundColor="white";
+                //cell23.textContent="focus";
+            });
+
+            cell24=document.getElementById("cell24");
+            cell24.textContent="copy";
+            document.addEventListener("copy",function(){
+                cell24.textContent="copied";
+                cell24.style.backgroundColor="#F0E68C";
+            });
+
+            cell30=document.getElementById("cell30");
+            cell30.textContent="cut";
+            document.addEventListener("cut",function(){
+                cell30.textContent="cut a content";
+                cell30.style.backgroundColor="#66CDAA";
+            });
+
+             cell31=document.getElementById("cell31");
+            cell31.textContent="paste";
+            document.addEventListener("paste",function(){
+                cell31.textContent="paste a content";
+                cell31.style.backgroundColor="#FFE4C4";
+            });
+
+            cell32=document.getElementById("cell32");
+            cell32.textContent="scroll";
+            document.addEventListener("scroll",function(){
+                cell32.textContent="scrolling";
+                cell32.style.backgroundColor="#FFE4E1";
+            });
+
+            cell33=document.getElementById("cell33");
+            cell33.textContent="select";
+            document.addEventListener("select",function(){
+                cell33.textContent="selecting";
+                cell33.style.backgroundColor="#BC8F8F";
+            });
+        </script>
+    </body>
+</html>

@@ -1,0 +1,93 @@
+<html>
+
+<body>
+    <script>
+        let col = parseInt(prompt("Enter a Column = "));
+        let row = parseInt(prompt("Enter a Row = "));
+
+        const table = document.createElement("table");
+        table.setAttribute("id", "main");
+        table.border = "1px solid";
+        table.cellPadding = "8px";
+
+
+        //add heading row... at first time
+        const headerrow = document.createElement("tr");
+        for (let i = 0; i < col; i++) {
+            let th = document.createElement("th");
+            th.textContent = "Heading " + i;
+            headerrow.appendChild(th);
+        }
+
+        table.appendChild(headerrow);
+
+        //add data row.. at first time
+        for (let i = 0; i < row; i++) {
+            let datarow = document.createElement("tr");
+            datarow.id="row"+i;
+            for (let j = 0; j < col; j++) {
+                let td = document.createElement("td");
+                td.textContent = "Row " + i + " Column " + j;
+                datarow.appendChild(td);
+            }
+            table.appendChild(datarow);
+        }
+
+        //add new row ...
+        function addrow() {
+            
+            let newtr=document.createElement("tr");
+                                            
+            row++;
+            for(let i=0;i<col;i++){
+                let newcell=document.createElement("td");
+                newtr.id="row"+(row-1);
+                newcell.textContent="Row "+(row-1)+" Column "+i;
+                newtr.appendChild(newcell);
+            }
+            
+            document.getElementById("main").appendChild(newtr);
+        }
+
+        //add new column..
+        function addcol(){
+           
+            let th = document.createElement("th");
+            th.textContent = "Heading " + (col++);
+            headerrow.appendChild(th)
+
+            
+            for(let i=0;i<row;i++){
+                let newcell=document.createElement("td");
+                newcell.textContent="Row "+i+" Column "+(col-1);
+                document.getElementById("row"+i).appendChild(newcell);
+            }
+        }
+        
+        //delete row
+
+        function deleterow(){
+            
+        }
+
+         let btn1 = document.createElement("button");
+         let btn2 = document.createElement("button");
+        btn1.setAttribute("id", "adrow");
+        btn1.textContent = "Add a Row";
+        btn1.onclick = addrow;
+
+        btn2.setAttribute("id", "adcol");
+        btn2.textContent = "Add a Column";
+        btn2.onclick = addcol;
+
+        document.body.appendChild(btn1);
+        document.body.appendChild(btn2);
+        document.body.appendChild(table);
+       
+
+
+
+    </script>
+</body>
+
+</html>

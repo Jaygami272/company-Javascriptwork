@@ -1,0 +1,140 @@
+<html>
+
+<body>
+    <script>
+        document.body.style.height = "100%";
+        document.body.style.display="flex";
+        document.body.style.alignItems = "center";
+        document.body.style.justifyContent = "center";
+       
+
+        let startbutton=document.createElement("button");
+        startbutton.id="start";
+        startbutton.textContent="Start Game";
+
+        let restartbutton=document.createElement("button");
+        restartbutton.id="restart";
+        
+        restartbutton.textContent="Restart Game";
+
+        let buttondiv=document.createElement("div");
+        buttondiv.style.justifyContent="center";
+        buttondiv.style.display="flex";
+        buttondiv.appendChild(startbutton);
+
+        let h3 = document.createElement("h3");
+        h3.id = "settime";
+        h3.textContent = "Time:00,";
+
+        
+        let sec = 10;
+        let countscore=0;
+        let score=document.createElement("h3");
+        score.id="score";
+        score.style.marginLeft="auto";
+        score.textContent="Score "+countscore;
+
+
+        let timescore=document.createElement("div");
+        timescore.appendChild(h3);
+        timescore.appendChild(score);
+        timescore.style.alignItems="center";
+        timescore.style.display="flex";
+
+
+        let maindiv = document.createElement("div");
+        maindiv.id="maindiv";
+        
+
+        let div = document.createElement("div");
+        div.id = "div";
+        
+
+        maindiv.appendChild(timescore);
+        maindiv.appendChild(div);
+        maindiv.appendChild(buttondiv);
+        document.body.appendChild(maindiv);
+   
+        
+        let k = 2;
+        let color = ['Tomato', 'Orange', 'DodgerBlue', 'MediumSeaGreen', 'Gray', 'SlateBlue', 'Violet', 'Yellow', 'Cyan'];
+        function fun() {
+
+            document.getElementById("div").innerHTML = "";
+
+            let table = document.createElement("table");
+            table.style.border = "1px solid";
+            table.style.borderRadius = "10px";
+            table.style.width="400px";
+            table.style.height="400px";
+
+            let r = Math.floor(Math.random() * k);
+            let c = Math.floor(Math.random() * 9);
+            console.log(c);
+            for (let i = 0; i < k; i++) {
+                let tr = document.createElement("tr");
+                for (let j = 0; j < k; j++) {
+                    let td = document.createElement("td");
+                    let px = 400 / k;
+                    td.width = px + "px";
+                    td.height = px + "px";
+                    td.style.backgroundColor = color[c];
+                    td.style.border = "1px solid";
+                    td.style.borderRadius = "5px";
+                    td.style.cursor = "pointer";
+
+                    if (i == r && j == r) {
+                        td.style.opacity = "0.4";
+                        if(sec>0){
+                        td.onclick = function () {
+                            if (k < 100) {
+                                countscore++;
+                                document.getElementById("score").innerText="Score "+countscore;
+                                k++;
+                                fun();
+                            }
+
+                        }
+                    }
+
+                    }
+
+
+                    tr.appendChild(td);
+                }
+
+                table.appendChild(tr);
+            }
+            div.appendChild(table);
+            
+
+        }
+
+
+        
+            
+        function timer() {
+
+            let time = setInterval(function () {
+                document.getElementById("settime").innerText = "Time: "+sec;
+                sec--;
+                if (sec == -1) {
+                    clearInterval(time);
+                    
+                }
+
+            },1000);
+        }
+
+        document.getElementById("start").addEventListener("click",function(){
+            timer();
+            fun();
+            document.getElementById("start").remove();
+           
+            
+        });
+        
+    </script>
+</body>
+
+</html>

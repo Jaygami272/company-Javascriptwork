@@ -1,0 +1,117 @@
+<html>
+
+<body>
+
+    <script>
+        let html = document.getElementById('html');
+
+
+        let col = parseInt(prompt("Enter column = "));
+        let row = parseInt(prompt("Enter row = "));
+        console.log("column = " + col);
+        console.log("Row = " + row);
+        // body.appendChild(row);
+        // body.appendChild(col);
+
+
+        let table = document.createElement("table");
+        table.id = "main";
+        table.border = "1px solid black";
+        table.cellPadding = "8px";
+
+        //
+        let header = document.createElement("tr");
+        for (let i = 0; i < col; i++) {
+            th = document.createElement("th");
+            th.textContent = "Heading " + i;
+            header.appendChild(th);
+        }
+
+        table.appendChild(header);
+
+
+        for (let j = 0; j < row; j++) {
+            let row = document.createElement("tr");
+            row.id = "row" + j;
+            for (let p = 0; p < col; p++) {
+                let rowcell = document.createElement("td");
+                rowcell.textContent = "Row " + j + " Column " + p;
+                row.appendChild(rowcell);
+            }
+
+            table.appendChild(row);
+        }
+
+
+        function addrow() {
+            row++;
+           
+            let newrow = document.createElement("tr");
+            newrow.id="row"+(row-1);
+            for (let i = 0; i < col; i++) {
+                let newcell = document.createElement("td");
+                newcell.textContent = "Row " + (row - 1) + " Column " + i;
+                newrow.appendChild(newcell);
+            }
+
+            table.appendChild(newrow);
+
+        }
+
+        function addcolumn() {
+            col++;
+        
+            let newth = document.createElement("th");
+            newth.textContent = "Heading " + (col - 1);
+            header.appendChild(newth);
+
+            for(let j=0;j<row;j++){
+                let getrow=document.getElementById("row"+j);
+                if(getrow){
+                let newcell=document.createElement("td");
+                newcell.textContent="Row "+j+ " Column "+(col-1);
+                getrow.appendChild(newcell);
+                }
+            }
+
+        }
+
+        function deleterow(){
+            let d=parseInt(prompt("Enter Row number"));
+            table.rows[d].remove();
+        }
+
+        function deletecolumn(){
+            let d=parseInt(prompt("Enter Column number"));
+            for(let i=0;i<table.rows.length;i++){
+              table.rows[i].cells[d-1].remove();
+            }
+            
+        }
+
+        let addrowbtn = document.createElement("button");
+        addrowbtn.textContent = "Add Row";
+        let addcolbtn = document.createElement("button");
+        addcolbtn.textContent = "Add Column";
+        let deleterowbtn=document.createElement("button");
+        deleterowbtn.textContent="Delete Row";
+        let deletecolbtn=document.createElement("button");
+        deletecolbtn.textContent="Delete Column";
+        deleterowbtn.onclick=deleterow;
+        deletecolbtn.onclick=deletecolumn;
+        addrowbtn.onclick = addrow;
+        addcolbtn.onclick = addcolumn;
+        console.log("table length= "+table.rows[0].cells.length);
+        document.body.appendChild(addrowbtn);
+        document.body.appendChild(addcolbtn);
+        document.body.appendChild(deleterowbtn);
+        document.body.appendChild(deletecolbtn);
+        document.body.appendChild(table);
+
+
+    </script>
+
+
+</body>
+
+</html>

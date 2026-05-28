@@ -1,0 +1,258 @@
+
+@media screen and (max-width: 992px){
+
+    .container{
+        padding-left:40px;
+        padding-right:40px;
+    }
+
+    .first-section-wrapper{
+        flex-direction:column;
+        gap:60px;
+    }
+
+    #rightsection,
+    #leftsection{
+        width:100%;
+    }
+
+    #leftsection{
+        height:500px;
+        align-items:center;
+    }
+
+    .secondline h1{
+        font-size:55px;
+    }
+
+    .secondsection-forthline{
+        flex-wrap:wrap;
+        gap:20px;
+    }
+
+    .secondsection-card{
+        min-width:300px;
+    }
+
+    .thirdsection .container .card-hero{
+        flex-direction:column;
+    }
+
+    .thirdsection .container .card-hero .card{
+        width:100%;
+    }
+
+    .fourthsection .container .card-container{
+        flex-wrap:wrap;
+    }
+
+    .fourthsection .container .card-container .card{
+        min-width:300px;
+    }
+
+    .fifthsection-wrapper{
+        flex-direction:column;
+        gap:50px;
+    }
+
+    .fifthsection .container .fifthsection-wrapper .leftsection,
+    .fifthsection .container .fifthsection-wrapper .rightsection{
+        width:100%;
+    }
+
+    .sixthsection .container .thirdline{
+        flex-direction:column;
+    }
+
+    .seventhsection .container .secondline{
+        flex-direction:column;
+        gap:40px;
+    }
+
+    .seventhsection .container .secondline .card{
+        width:100%;
+    }
+
+    .eighthesection .container .eighthesection-thirdline{
+        flex-wrap:wrap;
+        gap:40px;
+    }
+
+}
+
+
+
+
+@media screen and (max-width:768px){
+
+    .container{
+        padding-left:20px;
+        padding-right:20px;
+    }
+
+  
+
+    .wrapper{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    #navbar{
+        margin-left:0;
+    }
+
+    #navbar ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:10px;
+    }
+
+    li{
+        margin-left:0;
+    }
+
+   
+
+    .secondline h1{
+        font-size:38px;
+        text-align:center;
+    }
+
+    .thirdline{
+        max-width:100%;
+        text-align:center;
+    }
+
+    .firstline{
+        justify-content:center;
+    }
+
+    .fourthline{
+        width:100%;
+        flex-direction:column;
+    }
+
+    .fourthline input{
+        width:100%;
+    }
+
+    .fourthline button{
+        width:100%;
+    }
+
+    .fifthline{
+        margin:auto;
+    }
+
+   
+
+    #leftsection{
+        height:auto;
+        position:static;
+    }
+
+    .leftsection-circle,
+    .leftsection-halfcircle,
+    .leftsection-square{
+        position:static;
+        margin-bottom:20px;
+    }
+
+    .leftsection-halfcircle{
+        border-radius:20px;
+    }
+
+    
+
+    .secondsection-secondline,
+    .secondsection-thirdline,
+    .thirdsection-secondline,
+    .thirdsection-thirdline{
+        text-align:center;
+    }
+
+    .secondsection-card{
+        margin-right:0;
+    }
+
+  
+
+    .fourthsection .container .card-container{
+        flex-direction:column;
+    }
+
+    .fourthsection .container .card-container .card:hover{
+        transform:scale(1.03);
+    }
+
+ 
+
+    .fifthsection-wrapper{
+        padding:20px;
+    }
+
+    .fifthsection .container .fifthsection-wrapper .leftsection .imagediv{
+        width:100%;
+        height:auto;
+    }
+
+    .fifthsection .container .fifthsection-wrapper .leftsection .imagediv img{
+        width:100%;
+        height:auto;
+    }
+
+    .fifthsection .container .fifthsection-wrapper .leftsection .image-btn{
+        left:0;
+        margin:auto;
+    }
+
+  
+
+    .eighthesection .container .eighthesection-thirdline{
+        flex-direction:column;
+    }
+
+    .eighthesection .container .eighthesection-fourthline{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .eighthesection .container .eighthesection-fourthline div{
+        justify-content:center !important;
+        text-align:center;
+    }
+
+}
+
+
+@media screen and (max-width:480px){
+
+    .secondline h1{
+        font-size:30px;
+    }
+
+    .leftsection-circle,
+    .leftsection-halfcircle,
+    .leftsection-square{
+        width:140px;
+        height:140px;
+    }
+
+    .leftsection-circle p,
+    .leftsection-halfcircle p,
+    .leftsection-square p{
+        font-size:20px;
+    }
+
+    .firstsection-footer,
+    .seventhsection-footer{
+        flex-wrap:wrap;
+        height:auto;
+        padding:10px;
+        justify-content:center;
+        gap:10px;
+    }
+
+   
+
+}   

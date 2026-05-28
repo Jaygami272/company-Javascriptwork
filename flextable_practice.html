@@ -1,0 +1,94 @@
+<html>
+    <body>
+        <script>
+            let sec=10;
+            document.body.style.height="100%";
+            document.body.style.display="flex";
+            document.body.style.alignItems="center";
+            document.body.style.justifyContent="center";
+            let timelabel=document.createElement("label");
+             let scorelabel=document.createElement("label");
+            let labeldiv=document.createElement("div");
+            let buttondiv=document.createElement("div");
+            buttondiv.style.width="100%";
+            buttondiv.style.display="flex";
+            buttondiv.style.justifyContent="center";
+            let maindiv=document.createElement("div");
+            timelabel.id="timerlabel";
+            timelabel.innerText="Time : 00"
+            timelabel.style.marginRight="5px";
+             scorelabel.id="scorelabel";
+            scorelabel.innerText="Score : 0"
+           
+            let startbutton=document.createElement("button");
+            startbutton.textContent="Start Game";
+            
+            let tablediv=document.createElement("div");
+            tablediv.id="tablediv";
+
+            labeldiv.appendChild(timelabel);
+            labeldiv.appendChild(scorelabel);
+            buttondiv.appendChild(startbutton);
+            maindiv.appendChild(labeldiv);
+            maindiv.appendChild(tablediv);
+            maindiv.appendChild(buttondiv);
+            document.body.appendChild(maindiv);
+            let k=2;
+           
+            function fun(){
+                document.getElementById("tablediv").innerHTML="";
+
+                table=document.createElement("table");
+                table.border="1px solid black";
+                table.style.width="400px";
+                table.style.height="400px";
+
+                for(let i=0;i<k;i++){
+                    let tr=document.createElement("tr");
+                    let size=Math.floor(400/k);
+                    for(let j=0;j<k;j++){
+                        let td=document.createElement("td");
+                        td.style.width=size+"px";
+                        td.style.height=size+"px";
+                        td.onclick=function(){
+                            if(sec>0){
+                            k++;
+                            fun();
+                            }
+                        }
+                        tr.appendChild(td);
+                    }
+                    table.appendChild(tr);
+                tablediv.appendChild(table);
+                }
+
+                
+
+            }
+
+
+
+
+            startbutton.addEventListener("click",()=>{
+                console.log(result);
+                     timer();
+                      fun();
+                      startbutton.remove();
+            });
+            function timer(){
+                
+                 let time=setInterval(function(){
+                    
+                    document.getElementById("timerlabel").innerText="Time : "+sec;
+                    sec--;
+                    if(sec == -1){
+                        clearInterval(time);
+                    }
+                    
+                    
+            },1000);
+            }
+           
+        </script>
+    </body>
+</html>

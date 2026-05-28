@@ -1,0 +1,62 @@
+<html>
+
+<body>
+    <div style="justify-content: center;margin-top: 50px;display: flex;">
+        
+        <div id="alltimezon">
+            <table border="1px solid black" id="maintable">
+
+            </table>
+
+        </div>
+    </div>
+    <script>
+
+        const maintable = document.getElementById("maintable");
+
+        function changetime() {
+            maintable.innerHTML="";
+            const headtr = document.createElement("tr");
+            const countryth = document.createElement("th");
+            const timeth = document.createElement("th");
+
+            countryth.innerText = "Country";
+            timeth.innerText = "Time";
+
+            headtr.appendChild(countryth);
+            headtr.appendChild(timeth);
+
+            maintable.appendChild(headtr);
+
+            const countrywithtime = [
+                { country: "India", hours: 5, minutes: 30 },
+                { country: "USA", hours: -6, minutes: 0 },
+                { country: "Russia", hours: 9, minutes: 0 },
+                { country: "Australia", hours: 9, minutes: 30 },
+                { country: "Brazil", hours:-3,minutes:0},
+            ];
+            const now = new Date();
+            countrywithtime.forEach(c => {
+                let tr = document.createElement("tr");
+                let nametd = document.createElement("td");
+                nametd.style.width = "200px";
+                nametd.style.textAlign = "center";
+                let timetd = document.createElement("td");
+                timetd.style.width = "200px";
+                timetd.style.textAlign = "center";
+                nametd.innerText = c.country;
+                let ampm=now.getUTCHours() + c.hours >=12?'PM':'AM'
+
+                timetd.innerText = ((now.getUTCHours() + c.hours)%12 || 12).toString().padStart(2,'0') + ":" + ((now.getUTCMinutes() + c.minutes)%60||60).toString().padStart(2,'0') + ":" +  now.getUTCSeconds().toString().padStart(2,'0') +" " +ampm;
+
+                tr.appendChild(nametd);
+                tr.appendChild(timetd);
+                maintable.appendChild(tr);
+            });
+        }
+        changetime();
+            setInterval(changetime,1000);
+    </script>
+</body>
+
+</html>

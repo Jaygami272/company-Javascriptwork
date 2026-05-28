@@ -1,0 +1,26 @@
+Authentication Assignment 
+
+-----Registration
+	
+	1)catpcha Design
+		=>create a registration page and make sure there is a captcha field.
+		=>captcha must be display in image formate not in simple text, because bots can't evaluate them(create a captcha with 		equation eg. 8+9).
+		
+		=>match entered captcha in backend(captcha store with expire in session).
+	2)Email check
+		=>check entered email is exist or not before submit and insert into DB.
+	
+	
+------Login
+	
+	1)also add captcha System in login page
+
+	2)Forgot password
+		=>add forgot password system in login page.
+		=>when user click on forgot password then open new page with link.
+		=>forgot page is public.
+		=>we need to check there new password is same as there existing password, if same then popup this password is same as your old password.
+		=>after successfully reset password , it should be redirect on login page not at dashboard directly.
+
+
+-----if captcha is incorrect then give popup message and regenerate new captcha code

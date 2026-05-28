@@ -1,0 +1,952 @@
+ img {
+   max-width: 100%;
+   height: auto;
+ }
+
+ * {
+   box-sizing: border-box;
+   margin: 0%;
+   font-family: "Schibsted Grotesk", sans-serif;
+
+ }
+ 
+
+ .main-container {
+   background-color: antiquewhite;
+   padding-top: 20px;
+   overflow: hidden;
+ }
+
+ .container {
+   padding-left: 100px;
+   padding-right: 100px;
+   height: fit-content;
+ }
+
+
+ header {
+   max-width: 100%;
+   background-color: antiquewhite;
+ }
+
+ .wrapper {
+   display: flex;
+   align-items: center;
+ }
+
+ #logo p {
+   font-weight: bold;
+   font-size: 20px;
+ }
+
+ #navbar ul {
+   display: flex;
+   list-style-type: none;
+   align-items: center;
+ }
+
+ #navbar {
+   margin-left: auto;
+   text-align: center;
+
+ }
+
+ li {
+   margin-left: 15px;
+   font-size: 18px;
+ }
+
+ li button {
+   background-color: black;
+   color: white;
+   height: 25px;
+   border-radius: 6px;
+   align-items: center;
+   border: none;
+ }
+
+ .first-section-wrapper {
+   display: flex;
+   margin-top: 120px;
+   max-width: 100%;
+   flex-direction: row;
+ }
+
+
+
+ #rightsection {
+   width: 60%;
+ }
+
+ #leftsection {
+   width: 40%;
+   display: flex;
+   flex-direction: column;
+   align-items: flex-end;
+   position: relative;
+ }
+
+ .firstline {
+   display: flex;
+   align-items: center;
+   gap: 5px;
+   margin-bottom: 30px;
+ }
+
+ .secondline {
+   max-width: 100%;
+   margin-bottom: 20px;
+ }
+
+ .secondline h1 {
+   /* max-width: 50%; */
+   font-weight: 600;
+   font-size: 80px;
+ }
+
+ .thirdline {
+   max-width: 70%;
+   margin-bottom: 20px;
+
+ }
+
+ .fourthline {
+   display: flex;
+   border: 1px solid black;
+   width: fit-content;
+   box-shadow: 2px 2px;
+   margin-bottom: 50px;
+ }
+
+ .fourthline input,
+ button {
+   height: 50px;
+
+ }
+
+ .fourthline button {
+   background-color: orange;
+   color: black;
+   border: none;
+   font-weight: bold;
+ }
+
+ .fifthline {
+   background-color: rgb(245, 215, 176);
+   max-width: fit-content;
+   padding: 7px;
+   border-radius: 5px;
+ }
+
+ .leftsection-circle {
+   width: 200px;
+   height: 200px;
+   border-radius: 50%;
+   background-color: #FC7F3A;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   position: absolute;
+   bottom: 300px;
+   z-index: 1;
+
+
+ }
+
+ .leftsection-circle img {
+   width: 70px;
+   height: 70px;
+   position: relative;
+   bottom: 20px;
+ }
+
+ .leftsection-circle p {
+   font-family: "Ribeye", serif;
+   font-weight: 900;
+   max-width: 100px;
+   font-size: 30px;
+ }
+
+ .leftsection-halfcircle {
+   width: 200px;
+   height: 200px;
+   border-top-right-radius: 50%;
+   border-bottom-right-radius: 50%;
+   background-color: #FFBB38;
+   align-items: center;
+   justify-content: center;
+   display: flex;
+   flex-direction: column;
+   position: absolute;
+   right: 100px;
+   bottom: 157px;
+ }
+
+ .leftsection-halfcircle p {
+   font-family: "Ribeye", serif;
+   font-weight: 900;
+   max-width: 100px;
+   font-size: 30px;
+   margin-bottom: 15px;
+
+ }
+
+ .leftsection-halfcircle img {
+   width: 70px;
+   height: 70px;
+   position: relative;
+   bottom: 15px;
+   right: 50px;
+ }
+
+ .leftsection-square {
+   width: 200px;
+   height: 200px;
+   background-color: #389B48;
+   padding: 20px;
+   display: flex;
+   flex-direction: column;
+   font-family: "Ribeye", serif;
+   position: absolute;
+   right: 250px;
+   bottom: 0px;
+ }
+
+ .leftsection-square p {
+   font-family: "Ribeye", serif;
+   font-weight: 900;
+   max-width: 70px;
+   font-size: 30px;
+   color: white;
+ }
+
+ .leftsection-square img {
+   width: 70px;
+   height: 70px;
+   position: relative;
+   left: 60px;
+   top: 5px;
+ }
+
+ .firstsection-footer {
+   background-color: black;
+   height: 60px;
+   margin-top: 90px;
+   color: white;
+   text-align: center;
+   display: flex;
+   width: 100%;
+ }
+
+ .firstsection-footer div{
+  width: 100%;
+ }
+
+ .secondsection {
+   margin-top: 150px;
+ }
+
+ .secondsection-firstline {
+   display: flex;
+   justify-content: center;
+   margin-bottom: 10px;
+ }
+
+ .secondsection-firstline button {
+   border-radius: 30px;
+   width: 150px;
+   height: 30px;
+   border: none;
+   background-color: #FC7F3A;
+
+ }
+
+ .secondsection-secondline {
+   display: flex;
+   justify-content: center;
+   font-size: 20;
+   font-weight: bold;
+ }
+    
+ .secondsection-thirdline {
+   display: flex;
+   justify-content: center;
+   margin-bottom: 25px;
+
+ }
+
+ .secondsection-forthline {
+   display: flex;
+ }
+
+ .secondsection-card {
+   background-color: #e4dfc5;
+   width: 100%;
+   height: auto;
+   margin-right: 20px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   padding: 50px;
+   border-radius: 5px;
+
+ }
+
+ .secondsection-card-btn {
+   border: none;
+   box-shadow: 2px 2px black;
+   border-radius: 2px;
+   width: 150px;
+   height: 40px;
+   margin-top: 10px;
+ }
+
+ .thirdsection {
+   margin-top: 150px;
+ }
+
+ .thirdsection-firstline {
+   display: flex;
+   justify-content: center;
+   margin-bottom: 10px;
+ }
+
+ .thirdsection-firstline button {
+   border-radius: 30px;
+   width: 100px;
+   height: 30px;
+   border: none;
+   background-color: skyblue;
+ }
+
+ .thirdsection-secondline {
+   display: flex;
+   justify-content: center;
+   font-size: 20;
+   font-weight: bold;
+ }
+
+ .thirdsection-thirdline {
+   display: flex;
+   justify-content: center;
+   margin-bottom: 25px;
+
+ }
+
+ .thirdsection .container .card-hero {
+   display: flex;
+   max-width: 100%;
+   gap: 10px;
+ }
+
+ .thirdsection .container .card-hero .card-content {
+   margin-left: 10px;
+
+
+ }
+
+ .thirdsection .container .card-hero .card {
+   height: fit-content;
+   background-color: aliceblue;
+   width: 50%;
+   position: relative;
+
+ }
+
+ .thirdsection .container .card-hero .card-content button {
+   margin-top: 30px;
+   width: 120px;
+   height: 30px;
+   border: 1px solid black;
+   border-radius: 20px;
+
+ }
+
+ .thirdsection .container .card-hero .card-content h3 {
+   margin-top: 10px;
+   margin-bottom: 10px;
+ }
+
+ .thirdsection .container .card-hero .card-content .viewallbtn {
+   background-color: #FFBB38;
+   border-radius: 0px;
+   position: absolute;
+   bottom: 0px;
+   right: 0px;
+   box-shadow: 2px 2px;
+
+ }
+
+ .fourthsection {
+   margin-top: 120px;
+ }
+
+ .top-content {
+   display: flex;
+   justify-content: center;
+   text-align: center;
+ }
+
+ .fourthsection .container .card-container {
+   max-width: 100%;
+   display: flex;
+   gap: 20px;
+ }
+
+ .fourthsection .container .card-container .card {
+   height: fit-content;
+   width: 100%;
+   border-radius: 10px;
+   padding: 30px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   background-color: #e4dfc5;
+   transition: background-color 0.3s ease, transform 0.3s ease;
+
+ }
+
+ .fourthsection .container .card-container .card h3,
+ p,
+ hr {
+   margin-bottom: 15px;
+
+ }
+
+ .fourthsection .container .card-container .card li {
+   list-style-type: "✓";
+   font-size: large;
+   line-height: 2.5;
+ }
+
+ .fourthsection .container .card-container .card button {
+   width: 100%;
+   height: 50px;
+   border: none;
+   color: black;
+   margin-top: 20px;
+   border-radius: 5px;
+   font-weight: bold;
+ }
+
+ .fourthsection .container .card-container .card ul {
+   margin: 0;
+   padding: 0;
+   list-style-position: outside;
+
+ }
+
+ .fourthsection .container .card-container .card li::before {
+   /* content: "\221A"; */
+   list-style-type:"✓";
+   color: black;
+   margin-right: 2px;
+
+ }
+
+ .fourthsection .container .card-container .card .price-content {
+   margin-bottom: 15px;
+   display: flex;
+   align-items: baseline;
+
+ }
+
+ .fourthsection .container .card-container .card:hover {
+   background-color: black;
+   color: white;
+   transform: scale(1.1) skew(10deg) ;
+   transition: transform 1s,background-color 2s;
+
+ }
+
+
+ .fourthsection .container .card-container .card:hover button {
+   box-shadow: 3px 3px white;
+ }
+
+ .fifthsection {
+   margin-top: 120px;
+   background-color: #64E379;
+ }
+
+ .fifthsection-wrapper {
+   padding: 50px;
+   display: flex;
+
+ }
+
+
+ .fifthsection .container .fifthsection-wrapper .rightsection {
+   width: 50%;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+ }
+
+ .imagediv img{
+  width: 300px;
+  height: 370px;
+ }
+
+
+
+ .fifthsection .container .fifthsection-wrapper .leftsection {
+   width: 50%;
+   display: flex;
+   flex-direction: column;
+
+ }
+
+ .fifthsection .container .fifthsection-wrapper .leftsection button {
+   width: 150px;
+   height: 40px;
+   border-radius: 50px;
+   border: 1px solid black;
+   background-color: #FFBB38;
+
+ }
+
+ .fifthsection .container .fifthsection-wrapper .leftsection .image-btn {
+   width: 160px;
+   height: 40px;
+   border-radius: 50px;
+   border: 1px solid black;
+   background-color: #FFBB38;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   position: relative;
+   bottom: 22px;
+   left: 90px;
+   gap: 10px;
+
+ }
+
+ .fifthsection .container .fifthsection-wrapper .leftsection .imagediv {
+   width: 350px;
+   height: 400px;
+   border-top-left-radius: 50%;
+   border-top-right-radius: 50%;
+   border: 1px solid black;
+   background-color: antiquewhite;
+   display: flex;
+   align-items: flex-end;
+   justify-content: center;
+
+ }
+
+ .sixthsection {
+   margin-top: 120px;
+ }
+
+ .sixthsection .container .thirdline {
+   display: flex;
+   gap: 20px;
+   max-width: 100%;
+ }
+
+
+ .sixthsection .container .thirdline .card-content {
+   margin-left: 10px;
+
+
+ }
+
+ .sixthsection .container .thirdline .card {
+   height: fit-content;
+   background-color: aliceblue;
+   width: 100%;
+   position: relative;
+
+ }
+
+ .sixthsection .container .thirdline .card-content button {
+   margin-top: 30px;
+   width: 120px;
+   height: 30px;
+   border: 1px solid black;
+   border-radius: 20px;
+
+ }
+
+ .sixthsection .container .thirdline .card-content h3 {
+   margin-top: 10px;
+   margin-bottom: 10px;
+ }
+
+ .seventhsection {
+   margin-top: 120px;
+   background-color: #FFC80A;
+ }
+
+ .seventhsection .container {
+   padding-top: 50px;
+   padding-bottom: 50px;
+   background-color: #FFC80A;
+ }
+
+ .seventhsection .container .secondline .card {
+   width: 50%;
+ }
+
+ .seventhsection .container .secondline .card input {
+   margin-bottom: 10px;
+   width: 100%;
+ }
+
+ .seventhsection .container .secondline {
+   display: flex;
+   gap: 90px;
+ }
+
+ .seventhsection-footer {
+   width: 100%;
+   height: 50px;
+   background-color: black;
+   display: flex;
+   align-items: center;
+   text-align: center;
+ }
+
+ .seventhsection-footer div{
+  width: 100%;
+ }
+
+ .eighthesection {
+   margin-top: 120px;
+ }
+
+ .eighthesection .container .eighthesection-thirdline {
+   margin-top: 80px;
+   display: flex;
+   width: 100%;
+
+ }
+
+ .eighthesection .container .eighthesection-fourthline {
+   margin-top: 70px;
+   display: flex;
+ }
+
+ .eighthesection .container .eighthesection-thirdline .cards {
+   width: 100%;
+ }
+
+ .eighthesection .container .eighthesection-thirdline .cards .heading {
+   margin-bottom: 30px;
+
+ }
+
+ .eighthesection .container .eighthesection-thirdline .cards .data {
+   margin-bottom: 10px;
+   font-weight: bold;
+
+ }
+
+ @media screen and (max-width:992px) {
+   .container {
+     padding-left: 40px;
+     padding-right: 40px;
+     height: fit-content;
+   }
+
+   .first-section-wrapper {
+     flex-direction: column;
+     gap: 60px;
+   }
+
+   #rightsection,
+   #leftsection {
+     width: 100%;
+     align-items: center;
+   }
+
+   #leftsection {
+     height: auto;
+     position: static;
+   }
+
+   .leftsection-circle,
+   .leftsection-halfcircle,
+   .leftsection-square {
+     position: static;
+     margin-bottom: 20px;
+   }
+
+   .leftsection-halfcircle {
+     border-radius: 20px;
+   }
+
+   .secondline h1 {
+     font-size: 55px;
+   }
+
+   .secondsection-forthline {
+     flex-wrap: wrap;
+     gap: 20px;
+   }
+
+   .secondsection-card {
+     min-width: 300px;
+   }
+
+   .thirdsection .container .card-hero {
+     flex-direction: column;
+   }
+
+   .thirdsection .container .card-hero .card {
+     width: 100%;
+   }
+
+   .fourthsection .container .card-container {
+     flex-wrap: wrap;
+   }
+
+   .fourthsection .container .card-container .card:hover {
+     background-color: black;
+     color: white;
+     transform: scale(1.0) skew(10deg);
+     transition: transform 1s;
+
+   }
+
+
+   .fourthsection .container .card-container .card:hover button {
+     box-shadow: 3px 3px white;
+   }
+
+   
+
+   .fifthsection .container .fifthsection-wrapper #rightsection,
+   .fifthsection .container .fifthsection-wrapper #leftsection {
+     width: 100%;
+   }
+
+   .sixthsection .container .thirdline {
+     flex-direction: column;
+   }
+
+   .sixthsection .container .thirdline .card {
+     width: 100%;
+   }
+
+   .seventhsection .container .secondline {
+     flex-direction: column;
+     gap: 40px;
+   }
+
+   .seventhsection .container .secondline .card {
+     width: 100%;
+   }
+
+   .eighthesection .container .eighthesection-thirdline {
+     flex-direction: column;
+     gap: 50px;
+   }
+
+
+ }
+
+ @media screen and (max-width:768px) {
+
+   .container {
+     padding-left: 20px;
+     padding-right: 20px;
+   }
+
+
+
+   .wrapper {
+     flex-direction: column;
+     gap: 20px;
+   }
+
+   #navbar {
+     margin-left: 0;
+   }
+
+   #navbar ul {
+     flex-wrap: wrap;
+     justify-content: center;
+     gap: 10px;
+   }
+
+   li {
+     margin-left: 0;
+   }
+
+
+
+   .secondline h1 {
+     font-size: 38px;
+     text-align: center;
+   }
+
+   .thirdline {
+     max-width: 100%;
+     text-align: center;
+   }
+
+   .firstline {
+     justify-content: center;
+   }
+
+   .fourthline {
+     width: 100%;
+     flex-direction: column;
+   }
+
+   .fourthline input {
+     width: 100%;
+   }
+
+   .fourthline button {
+     width: 100%;
+   }
+
+   .fifthline {
+     margin: auto;
+   }
+
+
+
+   #leftsection {
+     height: auto;
+     position: static;
+   }
+
+   .leftsection-circle,
+   .leftsection-halfcircle,
+   .leftsection-square {
+     position: static;
+     margin-bottom: 20px;
+   }
+
+   .leftsection-halfcircle {
+     border-radius: 20px;
+   }
+
+
+
+   .secondsection-secondline,
+   .secondsection-thirdline,
+   .thirdsection-secondline,
+   .thirdsection-thirdline {
+     text-align: center;
+   }
+
+   .secondsection-card {
+     margin-right: 0;
+   }
+
+
+
+   .fourthsection .container .card-container {
+     flex-direction: column;
+   }
+
+   .fourthsection .container .card-container .card:hover {
+     transform: scale(1.03);
+   }
+
+
+
+   .fifthsection-wrapper {
+     padding: 20px;
+   }
+
+   .fifthsection .container .fifthsection-wrapper .leftsection .imagediv {
+     width: 100%;
+     height: auto;
+   }
+
+   .fifthsection .container .fifthsection-wrapper .leftsection .imagediv img {
+     width: 100%;
+     height: auto;
+   }
+
+   .fifthsection .container .fifthsection-wrapper .leftsection .image-btn {
+     left: 0;
+     margin: auto;
+   }
+
+
+
+   .eighthesection .container .eighthesection-thirdline {
+     flex-direction: column;
+   }
+
+   .eighthesection .container .eighthesection-fourthline {
+     flex-direction: column;
+     gap: 20px;
+   }
+
+   .eighthesection .container .eighthesection-fourthline div {
+     justify-content: center !important;
+     text-align: center;
+   }
+
+ }
+
+ @media screen and (max-width:480px) {
+
+   #rightsection {
+     width: 100%;
+   }
+
+   #leftsection {
+     width: 100%;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     position: relative;
+   }
+
+   .leftsection{
+    width: 100%;
+   }
+   .secondline h1 {
+     font-size: 50px;
+   }
+
+   .leftsection-circle,
+   .leftsection-halfcircle,
+   .leftsection-square {
+     width: 140px;
+     height: 140px;
+   }
+
+   .leftsection-circle img,
+   .leftsection-halfcircle img,
+   .leftsection-square img{
+     width: 30px;
+     height: 30px;
+   }
+
+   .leftsection-circle p,
+   .leftsection-halfcircle p,
+   .leftsection-square p {
+     font-size: 20px;
+   }
+
+   .firstsection-footer,
+   .seventhsection-footer {
+    
+     padding: 10px;
+     justify-content: center;
+     gap: 10px;
+   }
+
+   .fifthsection-wrapper{
+    flex-direction: column;
+    gap: 50px;
+   }
+
+   .fifthsection .container .fifthsection-wrapper .leftsection,
+   .fifthsection .container .fifthsection-wrapper .rightsection{
+    width: 100%;
+   }
+
+ }

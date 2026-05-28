@@ -1,0 +1,363 @@
+<html>
+
+<body>
+    <script>
+        document.body.style.height = "100%";
+        document.body.style.display = "flex";
+        document.body.style.alignItems = "center";
+        document.body.style.justifyContent = "center";
+
+        let table = document.createElement("table");
+        table.border = "1px solid";
+        table.style.borderRadius="10px";
+
+        let eastsignal = document.createElement("table");
+        eastsignal.border = "1px solid";
+        eastsignal.width = "25px";
+       
+        let westsignal = document.createElement("table");
+        westsignal.border = "1px solid";
+        westsignal.width = "25px";
+       
+        let northsignal = document.createElement("table");
+        northsignal.border = "1px solid";
+        northsignal.width = "60px";
+
+        let southsignal = document.createElement("table");
+        southsignal.border = "1px solid";
+        southsignal.width = "60px";
+        let northsec = 15, eastsec = 30, southsec = 45, westsec = 60;
+
+
+        window.onload = function () {
+            let time = setInterval(function () {
+                northsec--;
+                document.getElementById("northsecond").innerText = northsec;
+               
+                 eastsec--;
+                document.getElementById("eastsecond").innerText = eastsec;
+               
+                 southsec--;
+                document.getElementById("southsecond").innerText = southsec;
+               
+                westsec--;
+                document.getElementById("westsecond").innerText = westsec;
+                
+                signals();
+            }, 1000);
+
+
+        }
+
+        function signals() {
+
+            //north direction
+            if (northsec >= 7 && northsec <16) {
+                document.getElementById("northgreen").style.opacity = "1";
+                document.getElementById("northred").style.opacity = "0.2";
+
+            } else if (northsec < 7 && northsec >= 0) {
+                document.getElementById("northyellow").style.opacity = "1";
+                document.getElementById("northgreen").style.opacity = "0.2";
+                if (northsec == 0) {
+                    northsec = 60;
+                }
+
+            } else if (northsec >= 16 && northsec <= 60) {
+                document.getElementById("northred").style.opacity = "1";
+                document.getElementById("northyellow").style.opacity = "0.2";
+            }
+
+            //east direaction
+            if (eastsec >= 7 && eastsec < 16) {
+                document.getElementById("eastgreen").style.opacity = "1";
+                document.getElementById("eastred").style.opacity = "0.2";
+
+            } else if (eastsec < 7 && eastsec >= 0) {
+
+                document.getElementById("eastyellow").style.opacity = "1";
+                document.getElementById("eastgreen").style.opacity = "0.2";
+                if (eastsec == 0) {
+                    eastsec = 60;
+                }
+
+            } else if (eastsec >=16 && eastsec <= 60) {
+
+                document.getElementById("eastred").style.opacity = "1";
+                document.getElementById("eastyellow").style.opacity = "0.2";
+            }
+
+            //south direction
+            if (southsec >= 7 && southsec < 16) {
+                document.getElementById("southgreen").style.opacity = "1";
+                document.getElementById("southred").style.opacity = "0.2";
+
+            } else if (southsec < 7 && southsec >= 0) {
+
+                document.getElementById("southyellow").style.opacity = "1";
+                document.getElementById("southgreen").style.opacity = "0.2";
+                if (southsec == 0) {
+                    southsec = 60;
+                }
+
+            } else if (southsec >=16 && southsec <= 60) {
+
+                document.getElementById("southred").style.opacity = "1";
+                document.getElementById("southyellow").style.opacity = "0.2";
+            }
+
+            //west direction
+
+            if (westsec >= 7 && westsec < 16) {
+                document.getElementById("westgreen").style.opacity = "1";
+                document.getElementById("westred").style.opacity = "0.2";
+
+            } else if (westsec < 7 && westsec >= 0) {
+
+                document.getElementById("westyellow").style.opacity = "1";
+                document.getElementById("westgreen").style.opacity = "0.2";
+                if (westsec == 0) {
+                    westsec = 60;
+                }
+
+            } else if (westsec >=16 && westsec <=60) {
+
+                document.getElementById("westred").style.opacity = "1";
+                document.getElementById("westyellow").style.opacity = "0.2";
+            }
+        }
+
+
+        for (let i = 0; i < 3; i++) {
+            let tr = document.createElement("tr");
+            for (let j = 0; j < 3; j++) {
+                let td = document.createElement("td");
+                if (i == 0 && j == 1) {
+                    let northdiv=document.createElement("div");
+                    let h3div=document.createElement("div");
+                    let signaldiv=document.createElement("div");
+                    let h3 = document.createElement("h3");
+                    h3.id = "northsecond";
+                    h3.textContent = northsec;
+                    h3.style.color="white";
+                    h3div.appendChild(h3);
+                    td.style.border = "none";
+                    td.height = "200px";
+                    td.width = "60px";
+                    td.style.position = "relative";
+                    td.style.backgroundColor="black";
+                    let northtr = document.createElement("tr");
+                    let redtd = document.createElement("td");
+                    redtd.id = "northred";
+                    redtd.height = "20px";
+                    redtd.style.backgroundColor = "red";
+                    redtd.style.opacity = "0.2";
+                    redtd.width = "20px";
+                    redtd.style.borderRadius = "50%";
+                    let yellowtd = document.createElement("td");
+                    yellowtd.id = "northyellow";
+                    yellowtd.height = "20px";
+                    yellowtd.width = "20px";
+                    yellowtd.style.borderRadius = "50%";
+                    yellowtd.style.backgroundColor = "yellow";
+                    yellowtd.style.opacity = "0.4";
+                    let greentd = document.createElement("td");
+                    greentd.id = "northgreen";
+                    greentd.height = "20px";
+                    greentd.width = "20px";
+                    greentd.style.borderRadius = "50%";
+                    greentd.style.backgroundColor = "green";
+                    greentd.style.opacity = "0.4";
+                    northsignal.style.position = "absolute";
+                    northsignal.style.bottom = "0";
+                    northsignal.style.backgroundColor="white";
+                    northtr.appendChild(redtd);
+                    northtr.appendChild(yellowtd);
+                    northtr.appendChild(greentd);
+                    northsignal.appendChild(northtr);
+                    signaldiv.appendChild(northsignal);
+                    h3div.style.marginBottom="155px";
+                    h3div.style.textAlign="center";
+                    northdiv.appendChild(h3div);
+                    northdiv.appendChild(signaldiv);
+                    td.appendChild(northdiv);
+                } else if (i == 0 && j != 1) {
+                    td.height = "200px";
+                    td.width = "200px";
+                    td.style.border = "1px solid";
+                    td.style.backgroundColor="gray";
+                } else if (i == 1 && j != 1) {
+                    td.height = "60px";
+                    td.width = "200px";
+                    td.style.border = "none";
+                    if (j == 0) {
+                        westdiv = document.createElement("div");
+                        westdiv.style.backgroundColor="black";
+                        westdiv.style.display = "flex";
+                        h3div = document.createElement("div");
+                        signaldiv = document.createElement("div");
+                        signaldiv.style.backgroundColor="white";
+                        signaldiv.style.marginLeft = "auto";
+                        td.style.position = "relative";
+                        let h3 = document.createElement("h3");
+                        h3.id = "westsecond";
+                        h3.textContent = westsec;
+                        h3.style.color="white";
+                        h3div.appendChild(h3);
+                        let westtr1 = document.createElement("tr");
+                        let westtr2 = document.createElement("tr");
+                        let westtr3 = document.createElement("tr");
+                        let redtd = document.createElement("td");
+                        redtd.id = "westred";
+                        redtd.height = "20px";
+                        redtd.width = "20px";
+                        redtd.style.borderRadius = "50%";
+                        redtd.style.backgroundColor = "red";
+                        redtd.style.opacity = "0.4";
+                        let yellowtd = document.createElement("td");
+                        yellowtd.id = "westyellow";
+                        yellowtd.height = "20px";
+                        yellowtd.width = "20px";
+                        yellowtd.style.borderRadius = "50%";
+                        yellowtd.style.backgroundColor = "yellow";
+                        yellowtd.style.opacity = "0.4";
+                        let greentd = document.createElement("td");
+                        greentd.id = "westgreen";
+                        greentd.height = "20px";
+                        greentd.width = "20px";
+                        greentd.style.borderRadius = "50%";
+                        greentd.style.backgroundColor = "green";
+                        greentd.style.opacity = "0.4";
+                        westtr1.appendChild(redtd);
+                        westtr2.appendChild(yellowtd);
+                        westtr3.appendChild(greentd);
+                        westsignal.appendChild(westtr1);
+                        westsignal.appendChild(westtr2);
+                        westsignal.appendChild(westtr3);
+                        signaldiv.appendChild(westsignal);
+                        westdiv.appendChild(h3div);
+                        westdiv.appendChild(signaldiv);
+                        td.appendChild(westdiv);
+                    } else {
+
+                        td.style.position = "relative";
+                        eastdiv=document.createElement("div");
+                        eastdiv.style.backgroundColor="black";
+                        eastdiv.style.display="flex";
+                        h3div = document.createElement("div");
+                        signaldiv = document.createElement("div");
+                        let h3 = document.createElement("h3");
+                        h3.id = "eastsecond";
+                        h3.textContent = eastsec;
+                        h3.style.color="white";
+                        h3div.appendChild(h3);
+                        h3div.style.marginLeft="auto";
+                        let easttr1 = document.createElement("tr");
+                        let easttr2 = document.createElement("tr");
+                        let easttr3 = document.createElement("tr");
+                        let redtd = document.createElement("td");
+                        redtd.id = "eastred";
+                        redtd.height = "20px";
+                        redtd.width = "20px";
+                        redtd.style.borderRadius = "50%";
+                        redtd.style.backgroundColor = "red";
+                        redtd.style.opacity = "0.4";
+                        let yellowtd = document.createElement("td");
+                        yellowtd.id = "eastyellow";
+                        yellowtd.height = "20px";
+                        yellowtd.width = "20px";
+                        yellowtd.style.borderRadius = "50%";
+                        yellowtd.style.backgroundColor = "yellow";
+                        yellowtd.style.opacity = "0.4";
+                        let greentd = document.createElement("td");
+                        greentd.id = "eastgreen";
+                        greentd.height = "20px";
+                        greentd.width = "20px";
+                        greentd.style.borderRadius = "50%";
+                        greentd.style.backgroundColor = "green";
+                        greentd.style.opacity = "0.4";
+                        easttr1.appendChild(redtd);
+                        easttr2.appendChild(yellowtd);
+                        easttr3.appendChild(greentd);
+                        eastsignal.appendChild(easttr1);
+                        eastsignal.appendChild(easttr2);
+                        eastsignal.appendChild(easttr3);
+                        eastsignal.style.backgroundColor="white";
+                        eastdiv.appendChild(eastsignal);
+                        eastdiv.appendChild(h3div);
+                        td.appendChild(eastdiv);
+                    }
+                } else if (i == 1 && j == 1) {
+                    td.height = "60px";
+                    td.width = "60px";
+                    td.style.border = "none";
+                    td.style.backgroundColor="black";
+
+                } else if (i == 2 && j == 1) {
+                    let southdiv=document.createElement("div");
+                    let h3div=document.createElement("div");
+                    let signaldiv=document.createElement("div");
+                    let h3 = document.createElement("h3");
+                    h3.id = "southsecond";
+                    h3.textContent = southsec;
+                    h3.style.color="white";
+                    h3div.appendChild(h3);
+                    td.style.border = "none";
+                    td.height = "200px";
+                    td.width = "60px";
+                    td.style.position = "relative";
+                    td.style.backgroundColor="black";
+                    let southtr = document.createElement("tr");
+                    let redtd = document.createElement("td");
+                    redtd.id = "southred";
+                    redtd.height = "20px";
+                    redtd.width = "20px";
+                    redtd.style.borderRadius = "50%";
+                    redtd.style.backgroundColor = "red";
+                    redtd.style.opacity = "0.4";
+                    let yellowtd = document.createElement("td");
+                    yellowtd.id = "southyellow";
+                    yellowtd.height = "20px";
+                    yellowtd.width = "20px";
+                    yellowtd.style.borderRadius = "50%";
+                    yellowtd.style.backgroundColor = "yellow";
+                    yellowtd.style.opacity = "0.4";
+                    let greentd = document.createElement("td");
+                    greentd.id = "southgreen";
+                    greentd.height = "20px";
+                    greentd.width = "20px";
+                    greentd.style.borderRadius = "50%";
+                    greentd.style.backgroundColor = "green";
+                    greentd.style.opacity = "0.4";
+                    southsignal.style.position = "absolute";
+                     southsignal.style.top = "0";
+                    southtr.appendChild(redtd);
+                    southtr.appendChild(yellowtd);
+                    southtr.appendChild(greentd);
+                    southsignal.appendChild(southtr);
+                    signaldiv.appendChild(southsignal);
+                    southdiv.appendChild(signaldiv);
+                    southdiv.appendChild(h3div);
+                    h3div.style.marginTop="155px";
+                    h3div.style.textAlign="center";
+                    southsignal.style.backgroundColor="white";
+                    td.appendChild(southdiv);
+                } else if (i == 2 && j != 1) {
+                    td.style.border = "1px solid";
+                    td.height = "200px";
+                    td.width = "200px";
+                    td.style.backgroundColor="gray";
+                }
+
+                tr.appendChild(td);
+            }
+            table.appendChild(tr);
+
+        }
+
+        document.body.appendChild(table);
+
+    </script>
+</body>
+
+</html>
